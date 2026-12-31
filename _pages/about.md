@@ -8,31 +8,38 @@ redirect_from:
 ---
 ## About me
 
-I am a PhD student in experimental condensed matter physics in the Department of Physics and Astronomy at Purdue University. My research focuses on quantum magnetism and strongly correlated electron systems, with particular emphasis on rare-earth–based quantum materials. I am especially interested in low-energy spin dynamics, frustrated magnetism, and emergent quantum phases in low-dimensional systems.
+I am a PhD candidate in experimental condensed matter physics at Purdue University, working with Prof. Arnab Banerjee. I grow crystals of quantum materials and study how their electrons and magnetic moments behave at very low temperatures and in high magnetic fields. Most of my work is on frustrated magnets, where competing interactions can keep the spins from settling into an ordered pattern even close to absolute zero.
 
-Prior to joining Purdue, I received my undergraduate and master’s degree in physics at Tribhuvan University, Nepal. During this period, I was involved in research at the Central Department of Physics, where I worked in the Advanced Materials Research Laboratory (AMRL). This work provided a strong theoretical foundation and early exposure to the electronic, magnetic, and topological properties of quantum materials, motivating my transition toward experimental research.
+A central question of my PhD is whether triangular-lattice magnets built from ytterbium can host a quantum spin liquid, a state in which the spins stay disordered but strongly entangled and their excitations split into fractions called spinons. In [TlYbSe₂](https://doi.org/10.1103/tc4h-cq9c), we found no long-range magnetic order down to 20 mK and a heat capacity consistent with spinons. In its sister compound [TlYbS₂](https://doi.org/10.1126/sciadv.aej9484), a collaboration led by Los Alamos National Laboratory found evidence that a magnetic field drives the ordered state continuously into a gapless spin liquid.
 
-At Purdue University, my work combines single-crystal growth, ultra-low-temperature thermodynamic and magnetic measurements, electrical transport, and neutron scattering experiments to investigate collective quantum behavior in real materials. I have experience working with both single-crystalline and polycrystalline samples and regularly collaborate with national laboratories and international research groups.
+I follow a material from synthesis to measurement. I grow crystals by flux, chemical vapor transport, and Bridgman methods, then measure their magnetization, AC susceptibility, and heat capacity. I also carry out neutron scattering experiments at Oak Ridge National Laboratory. At the National High Magnetic Field Laboratory, I measure at temperatures down to 20 mK and in fields up to 35 T.
+
+My [publications](/publications/), [talks](/talks/), and [CV](/cv/) have the details.
 
 ---
 
 ## Research interests
 
-- Quantum magnetism and frustrated spin systems  
-- Rare-earth–based triangular-lattice and kagome materials  
-- Low-energy spin dynamics and emergent quantum phases  
-- Ultra-low-temperature thermodynamic and magnetic measurements  
-- Neutron scattering and spectroscopy  
-- Crystal electric field effects in correlated materials  
+**Triangular-lattice magnets and quantum spin liquids.** I study the ytterbium delafossites TlYbSe₂ and TlYbS₂ to learn when a frustrated magnet orders, when it stays disordered, and how a magnetic field moves it between the two. Our [thermodynamic study of TlYbS₂](https://arxiv.org/abs/2609.11881) maps its strong magnetic anisotropy and a series of field-induced phases.
+
+**Honeycomb and other frustrated magnets.** I study α-RuCl₃ and ErI₃, two honeycomb magnets, using neutron scattering and low-temperature measurements. I also contributed to a neutron and magnetization study of [HoB₄](https://www.mdpi.com/1996-1944/18/11/2504), whose magnetic atoms form a frustrated Shastry–Sutherland lattice.
+
+**Kagome metals.** In these materials, magnetism, electronic topology, and mobile electrons meet in one crystal. I have worked on the anomalous Hall effect in [Fe₃Sn](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.108.075164) and on heat and charge transport in [TbCr₆Ge₆](https://arxiv.org/abs/2512.16868), and I grow and characterize the heavy-fermion candidate YbCr₆Ge₆.
+
+**Crystal growth and new materials.** I have grown single crystals of more than a dozen quantum materials, including chalcogenides, halides, and intermetallics. I am interested in finding new magnetic materials and in using electrical and thermal transport to study their excitations.
 
 ---
 
 ## Academic background
 
-My academic training began with a strong emphasis on theoretical and computational physics during my studies at Tribhuvan University. Through research experience and international collaborations, I developed a growing interest in understanding how theoretical concepts in quantum materials manifest in experiments. This motivation led me to pursue doctoral research in experimental condensed matter physics, where I now focus on uncovering emergent phenomena in strongly correlated quantum systems.
+I studied physics at Tribhuvan University in Nepal, first at Butwal Multiple Campus for my bachelor's degree and then at the Central Department of Physics in Kirtipur for my master's.
+
+I began in theory and computation. In Prof. Madhav Prasad Ghimire's group at the Central Department of Physics, I used density functional theory to calculate the electronic, magnetic, and optical properties of double perovskites, and later worked on topological materials such as the [Weyl semimetal Mo₀.₅W₀.₅Te₂](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.105.125138). That work taught me to look for promising materials through their crystal structure and symmetry.
+
+I wanted to make these materials and measure them directly, so I moved to experiment when I joined Purdue in 2021. I still use what I learned from the calculations when I choose which crystals to grow.
 
 ---
 
-## This website
+## About this website
 
-This website documents my research activities, including publications, talks, teaching experience, and ongoing projects. It is intended as a resource for researchers, collaborators, and students interested in quantum materials and condensed matter physics. Please feel free to explore the site or reach out for discussion or collaboration.
+This site collects my publications, talks, teaching, and crystal growth work. It is meant for researchers, collaborators, and students interested in quantum materials. If you would like to discuss the work or collaborate, please [email me](mailto:bbelbase@purdue.edu).
