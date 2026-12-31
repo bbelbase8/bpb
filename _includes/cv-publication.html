@@ -1,0 +1,6 @@
+{% include base_path %}
+{% if post.authors.first %}{% assign cv_authors = post.authors | join: ", " %}{% else %}{% assign cv_authors = post.authors %}{% endif %}
+<li>
+  {{ cv_authors | replace: "Bishnu Prasad Belbase", "<strong>Bishnu Prasad Belbase</strong>" | replace: "Bishnu P. Belbase", "<strong>Bishnu P. Belbase</strong>" }},
+  “<a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>”, {{ post.venue }}{% if post.cv_status %}, {{ post.cv_status }}{% endif %}.{% if post.equal_contribution %} ({{ post.equal_contribution }} contributed equally.){% endif %}
+</li>

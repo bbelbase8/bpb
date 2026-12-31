@@ -8,6 +8,7 @@ venue: "Physical Review B 108, 075164 (2023)"
 paperurl: "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.108.075164"
 doi: "10.1103/PhysRevB.108.075164"
 
+equal_contribution: "Bishnu P. Belbase and Linda Ye"
 authors:
   - Bishnu P. Belbase
   - Linda Ye
