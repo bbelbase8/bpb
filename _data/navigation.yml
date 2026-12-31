@@ -29,5 +29,6 @@ main:
   # - title: "CV"
   #   url: /cv-json/
     
-  - title: "Guide"
-    url: /markdown/
+  # The guide is unpublished (see _pages/markdown.md).
+  # - title: "Guide"
+  #   url: /markdown/

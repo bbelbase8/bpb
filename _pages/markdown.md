@@ -1,6 +1,7 @@
 ---
 permalink: /markdown/
 title: "Markdown"
+published: false # kept in GitHub for reference; delete this line to put the page back on the site
 author_profile: true
 redirect_from: 
   - /md/
