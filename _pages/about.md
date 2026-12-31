@@ -1,6 +1,6 @@
 --- 
 permalink: /
-title: "Physics behind my life"
+title: "Crystal growth and quantum magnetism"
 author_profile: true
 redirect_from:
  -/about/
@@ -32,7 +32,7 @@ My [publications](/publications/), [talks](/talks/), and [CV](/cv/) have the det
 
 ## Academic background
 
-I studied physics at Tribhuvan University in Nepal, first at Butwal Multiple Campus for my bachelor's degree and then at the Central Department of Physics in Kirtipur for my master's.
+I studied physics at Tribhuvan University in Nepal, first at Butwal Multiple Campus for my bachelor's degree and then at the Central Department of Physics in Kirtipur for my master's. My interest in research began in the second year of my bachelor's, when I attended my first national conference, the Seminar on Material Science and Engineering (SMSE-2014).
 
 I began in theory and computation. In Prof. Madhav Prasad Ghimire's group at the Central Department of Physics, I used density functional theory to calculate the electronic, magnetic, and optical properties of double perovskites, and later worked on topological materials such as the [Weyl semimetal Mo₀.₅W₀.₅Te₂](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.105.125138). That work taught me to look for promising materials through their crystal structure and symmetry.
 
