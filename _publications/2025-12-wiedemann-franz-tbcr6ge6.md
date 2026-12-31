@@ -5,7 +5,9 @@ category: manuscripts
 permalink: /publication/2025-12-wiedemann-franz-tbcr6ge6
 excerpt: "Experimental evidence for a breakdown of the Wiedemann–Franz law and a pronounced thermal Hall effect in the kagome metal TbCr₆Ge₆."
 date: 2025-12-18
-venue: "arXiv preprint"
+venue: "arXiv:2512.16868"
+cv_section: preprint
+cv_status: submitted
 paperurl: "https://arxiv.org/abs/2512.16868"
 #bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'
 authors:

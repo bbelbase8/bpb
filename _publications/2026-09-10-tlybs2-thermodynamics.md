@@ -5,6 +5,7 @@ category: manuscripts
 permalink: /publication/2026-09-10-tlybs2-thermodynamics
 date: 2026-09-10
 venue: "arXiv:2609.11881"
+cv_section: preprint
 paperurl: "https://arxiv.org/abs/2609.11881"
 authors:
   - Bishnu P. Belbase

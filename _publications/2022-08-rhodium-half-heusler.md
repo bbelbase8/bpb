@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/rhodium-half-heusler-thermoelectric
 date: 2022-08-15
-venue: "Physical Chemistry Chemical Physics 24, Issue 33 (2022)"
+venue: "Physical Chemistry Chemical Physics 24, 19844–19852 (2022)"
 paperurl: "https://pubs.rsc.org/en/content/articlelanding/2022/cp/d2cp02504c"
 doi: "10.1039/D2CP02504C"
 
