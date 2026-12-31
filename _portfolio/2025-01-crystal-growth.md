@@ -22,9 +22,7 @@ Representative materials synthesized include:
 
 - TlYbSe₂ (single crystals)  
 - TlYbS₂ (single crystals)  
-- YbCr₆Ge₆  
 - GdTe₃  
-- RI₃  
 - BaCo₂(AsO₄)₂  
 - Related rare-earth chalcogenides and intermetallic compounds  
 <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin: 2em 0;">

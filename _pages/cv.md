@@ -52,8 +52,8 @@ Selected Synthesis and Crystal-Growth Projects
 ======
 
 * Rare-earth triangular-lattice chalcogenides: TlYbS₂, TlYbSe₂, KYbSe₂
-* Kagome and intermetallic systems: YbCr₆Ge₆, TbCr₆Ge₆, YCr₆Ge₆, LuCr₆Ge₆, YMn₆Sn₆, TbMn₆Sn₆, FeSb
-* Air-sensitive magnetic halides: ErI₃, α-RuCl₃
+* Kagome and intermetallic systems: TbCr₆Ge₆, YCr₆Ge₆, LuCr₆Ge₆, YMn₆Sn₆, TbMn₆Sn₆, FeSb
+* Air-sensitive magnetic halides: α-RuCl₃
 * Other low-dimensional materials: Ca₃Co₂O₆, α-CoV₂O₆, GdTe₃, Bi₂Te₃, BaCo₂(AsO₄)₂
 
 Selected Research Projects
@@ -63,11 +63,9 @@ Selected Research Projects
 
 * Grew and characterized triangular-lattice delafossites TlYbS₂ and TlYbSe₂ using magnetization, AC susceptibility, heat capacity, high-field measurements, and neutron scattering.
 * Investigated field-induced magnetic phases and low-energy excitations in α-RuCl₃ using triple-axis neutron spectroscopy.
-* Studied magnetic ordering and anisotropy in the two-dimensional honeycomb magnet ErI₃.
 
 **Kagome and correlated metallic systems**
 
-* Grew and characterized the kagome heavy-fermion candidate YbCr₆Ge₆ using magnetization, heat capacity, and electrical transport.
 * Contributed to electrical and thermal transport studies of TbCr₆Ge₆, including Wiedemann–Franz law violation and the thermal Hall effect.
 
 Technical Expertise
@@ -98,7 +96,7 @@ Technical Expertise
 * Extensive experience planning and conducting neutron diffraction and spectroscopy experiments at the Spallation Neutron Source and High Flux Isotope Reactor at Oak Ridge National Laboratory
 * Time-of-flight inelastic neutron scattering at CNCS and SEQUOIA; cold- and thermal-neutron triple-axis spectroscopy at CTAX and HB-3; single-crystal neutron diffraction at DEMAND/HB-3A and WAND²/HB-2C; and neutron powder diffraction at HB-2A
 * Experience preparing beamtime proposals, planning experiments, operating low-temperature and high-field sample environments, and reducing and interpreting neutron-scattering data
-* Neutron investigations of α-RuCl₃, TlYbS₂, TlYbSe₂, YbCr₆Ge₆, Cr₇Te₁₂, Sr₃CoTa₂O₉, and Yb₂Si₂O₇
+* Neutron investigations of α-RuCl₃, TlYbS₂, TlYbSe₂, Cr₇Te₁₂, Sr₃CoTa₂O₉, and Yb₂Si₂O₇
 
 **Data analysis and computational methods**
 
