@@ -1,6 +1,6 @@
 --- 
 permalink: /
-title: "Crystal growth and quantum magnetism"
+title: "Quantum materials research"
 author_profile: true
 redirect_from:
  -/about/
@@ -10,7 +10,11 @@ redirect_from:
 
 I am a PhD candidate in experimental condensed matter physics at Purdue University, working with Prof. Arnab Banerjee. I grow crystals of quantum materials and study how their electrons and magnetic moments behave at very low temperatures and in high magnetic fields. Most of my work is on frustrated magnets, where competing interactions can keep the spins from settling into an ordered pattern even close to absolute zero.
 
-A central question of my PhD is whether triangular-lattice magnets built from ytterbium can host a quantum spin liquid, a state in which the spins stay disordered but strongly entangled and their excitations split into fractions called spinons. In [TlYbSe₂](https://doi.org/10.1103/tc4h-cq9c), we found no long-range magnetic order down to 20 mK and a heat capacity consistent with spinons. In its sister compound [TlYbS₂](https://doi.org/10.1126/sciadv.aej9484), a collaboration led by Los Alamos National Laboratory found evidence that a magnetic field drives the ordered state continuously into a gapless spin liquid.
+A central goal of my PhD is to find new quantum spin liquid candidates. In most magnets, the spins settle into a regular pattern on cooling. In a quantum spin liquid, quantum fluctuations prevent this even at absolute zero, and the spins stay strongly entangled with one another. The excitations of such a state behave like fractions of an electron, and some types of spin liquid could one day be used for quantum computing that is protected against errors.
+
+The difficulty is finding a clean example. In many candidates, small additional interactions between the spins restore magnetic order at low temperature. In others, defects or atomic disorder in the crystal can imitate the behavior of a spin liquid. It usually takes several kinds of measurements on good samples to tell these cases apart.
+
+I approach this problem by growing and studying new materials with triangular, honeycomb, and kagome lattices, where the geometry or the competition between interactions works against magnetic order. I look for systems that lie close to a quantum spin liquid phase, and I use temperature and magnetic field to explore how near they are. The long-term motivation is to find materials clean enough to test the theory and, eventually, to be useful in applications.
 
 I follow a material from synthesis to measurement. I grow crystals by flux, chemical vapor transport, and Bridgman methods, then measure their magnetization, AC susceptibility, and heat capacity. I also carry out neutron scattering experiments at Oak Ridge National Laboratory. At the National High Magnetic Field Laboratory, I measure at temperatures down to 20 mK and in fields up to 35 T.
 
@@ -20,11 +24,11 @@ My [publications](/publications/), [talks](/talks/), and [CV](/cv/) have the det
 
 ## Research interests
 
-**Triangular-lattice magnets and quantum spin liquids.** I study the ytterbium delafossites TlYbSe₂ and TlYbS₂ to learn when a frustrated magnet orders, when it stays disordered, and how a magnetic field moves it between the two. Our [thermodynamic study of TlYbS₂](https://arxiv.org/abs/2609.11881) maps its strong magnetic anisotropy and a series of field-induced phases.
+**Triangular-lattice magnets and quantum spin liquids.** One of the main focuses of my PhD is the ytterbium-based delafossites TlYbSe₂ and TlYbS₂. I want to learn when a frustrated magnet orders, when it stays disordered, and how a magnetic field moves it between the two. We have followed their behavior down to millikelvin temperatures. In [TlYbSe₂](https://doi.org/10.1103/tc4h-cq9c), we found evidence for a finite density of states of spinons, the fractional excitations expected in a quantum spin liquid. In [TlYbS₂](https://doi.org/10.1126/sciadv.aej9484), evidence for mobile spinons appears once a magnetic field suppresses the magnetic order. Both are promising quantum spin liquid candidates for future study.
 
-**Honeycomb and other frustrated magnets.** I study α-RuCl₃ and ErI₃, two honeycomb magnets, using neutron scattering and low-temperature measurements. I also contributed to a neutron and magnetization study of [HoB₄](https://www.mdpi.com/1996-1944/18/11/2504), whose magnetic atoms form a frustrated Shastry–Sutherland lattice.
+**Honeycomb magnets.** The honeycomb magnet α-RuCl₃ is widely studied as a [proximate Kitaev quantum spin liquid](https://doi.org/10.1038/nmat4604). It orders magnetically at low temperature, but a magnetic field can suppress that order. I use neutron scattering to study how its magnetic excitations change with temperature and field around the proposed spin liquid regime. Motivated by α-RuCl₃, I am also synthesizing and studying related honeycomb halides. Stay tuned for those results.
 
-**Kagome metals.** In these materials, magnetism, electronic topology, and mobile electrons meet in one crystal. I have worked on the anomalous Hall effect in [Fe₃Sn](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.108.075164) and on heat and charge transport in [TbCr₆Ge₆](https://arxiv.org/abs/2512.16868), and I grow and characterize the heavy-fermion candidate YbCr₆Ge₆.
+**Kagome metals.** Besides insulating magnets, I am interested in metals where magnetism and mobile electrons affect each other. I began working on kagome materials during my master's, using density functional theory, and I continue to study them. My work includes the anomalous Hall effect in [Fe₃Sn](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.108.075164) and compounds of the "166" family, including heat and charge transport in [TbCr₆Ge₆](https://arxiv.org/abs/2512.16868).
 
 **Crystal growth and new materials.** I have grown single crystals of more than a dozen quantum materials, including chalcogenides, halides, and intermetallics. I am interested in finding new magnetic materials and in using electrical and thermal transport to study their excitations.
 
